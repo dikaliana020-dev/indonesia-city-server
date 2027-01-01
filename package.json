@@ -1,0 +1,1 @@
+{"name":"indonesia-city-server","version":"1.0.0","scripts":{"start":"node index.js"},"dependencies":{"@colyseus/core":"^0.16.0","@colyseus/ws-transport":"^0.16.0","@colyseus/schema":"^3.0.0"},"engines":{"node":">=18"}}
